@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkrunoob"]=self["webpackChunkrunoob"]||[]).push([[594],{96:function(n,u,r){r.r(u),r.d(u,{default:function(){return f}});var t=r(4055);const a={class:"about"},e=(0,t.Lk)("h1",null,"This is an about page",-1),o=[e];function s(n,u){return(0,t.uX)(),(0,t.CE)("div",a,o)}var c=r(5932);const i={},b=(0,c.A)(i,[["render",s]]);var f=b}}]);
+//# sourceMappingURL=about.e3a75e24.js.map
